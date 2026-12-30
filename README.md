@@ -246,6 +246,3 @@ Run generated tests in an isolated environment, compute real per-file coverage, 
 - Frontend production build: `npm run build`
 - Python syntax compilation of the updated regression predictor and test generator: `python -m py_compile app/ai/regression_predictor.py app/ai/test_generator.py` (run from `backend`)
 
-## License
-
-See [LICENSE](LICENSE).
